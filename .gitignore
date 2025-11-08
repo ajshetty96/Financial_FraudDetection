@@ -2,3 +2,8 @@ AIML.csv
 .ipynb_checkpoints/
 .DS_Store
 __pycache__/
+AIML.csv
+.DS_Store
+.ipynb_checkpoints/
+*.pickle
+__pycache__/
